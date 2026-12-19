@@ -4,7 +4,7 @@ export default defineConfig({
   entry: ["src/cli.ts"],
   format: ["esm"],
   platform: "node",
-  target: "node22",
+  target: "node26",
   // The bin is the only entry, so the shebang goes on the bundle itself.
   banner: { js: "#!/usr/bin/env node" },
   dts: false,

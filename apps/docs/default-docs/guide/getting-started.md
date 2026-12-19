@@ -10,7 +10,7 @@ This guide takes you from nothing to a running docs site with your own scope. Yo
 
 ## Prerequisites
 
-- Node 22 or newer.
+- Node 26 or newer.
 - pnpm. The repo pins its version in `package.json#packageManager`; `corepack enable` makes `pnpm` resolve to it.
 - git.
 - For publishing later: an npm account and an org for your scope. See [Scopes](scopes.md).

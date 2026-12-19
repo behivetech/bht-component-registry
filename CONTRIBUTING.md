@@ -12,7 +12,7 @@ Thanks for helping with bht-component-registry. This file covers the template re
 
 ## Setup
 
-You need Node 22 or newer and pnpm (`corepack enable`), and a GitHub token with `read:packages`: for now the `@behivetech` packages install from GitHub Packages (see `.npmrc`).
+You need Node 26 or newer and pnpm (`corepack enable`), and a GitHub token with `read:packages`: for now the `@behivetech` packages install from GitHub Packages (see `.npmrc`).
 
 ```bash
 git clone https://github.com/behivetech/bht-component-registry.git

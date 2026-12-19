@@ -3,6 +3,7 @@
   "owned": [
     "apps/docs/**",
     ".npmrc",
+    ".nvmrc",
     "packages/**",
     "scripts/**",
     "plopfile.ts",

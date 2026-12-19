@@ -13,7 +13,7 @@
 # from a private registry. The runtime image is nginx and the exported folder,
 # nothing else. See docs/deploy.md.
 
-FROM node:24-alpine AS build
+FROM node:26-alpine AS build
 WORKDIR /repo
 RUN corepack enable
 # One copy, then install: workspace packages ship bin scripts and source that
