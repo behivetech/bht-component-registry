@@ -9,7 +9,7 @@ Made by [BEhive Tech](https://platform.behivetech.com). This repo is the open ve
 
 ## Quick start
 
-You need Node 22 or newer and pnpm (`corepack enable` gives you the pinned version).
+You need Node 26 or newer and pnpm (`corepack enable` gives you the pinned version).
 
 ```bash
 npx create-bht-component-registry my-registry

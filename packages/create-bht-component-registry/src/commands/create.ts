@@ -253,9 +253,6 @@ function printNextSteps(dir: string, scope: string, installed: boolean, log: Log
   if (!installed) log.info("  pnpm install");
   log.info("  pnpm dev");
   log.blank();
-  log.info("The docs site and every component install @behivetech packages from GitHub Packages for now (see .npmrc):");
-  log.info("export NODE_AUTH_TOKEN=<a GitHub token with read:packages> before `pnpm install`, and add it as the secret PACKAGES_READ_TOKEN in CI.");
-  log.blank();
   log.info(`Create the npm org for @${scope} at https://www.npmjs.com/org/create before your first \`pnpm release\`.`);
   log.info("Guide: apps/docs/default-docs/guide/getting-started.md — also at /docs on the site. Pages under docs/ are yours; a same-path copy there replaces a default page.");
   log.info("Expanded version (dashboard, roles, audit log, on your infrastructure): apps/docs/default-docs/guide/expanded.md");
